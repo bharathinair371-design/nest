@@ -1,0 +1,56 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+header {
+  background: #003366;
+  color: red;
+  padding: 15px;
+}
+
+nav a {
+  color: yellow;
+  margin: 10px;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+footer {
+  background: #eee;
+  text-align: center;
+  padding: 10px;
+}
+.carousel-item img {
+  height: 400px; /* adjust as needed */
+  object-fit: cover; /* keeps image looking good */
+}
+.carousel-item img {
+  height: 300px;
+}
+.feature-wrapper {
+  width: 100%;
+  overflow-x: auto;   /* allows horizontal scroll */
+  white-space: nowrap;
+  scroll-behavior: smooth;
+}
+
+.feature-track {
+  display: flex;
+  gap: 20px;
+}
+
+.feature-item {
+  display: inline-block;
+  text-align: center;
+}
+
+.feature-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+}
